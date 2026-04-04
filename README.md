@@ -1,4 +1,4 @@
-# Atividade 01 de Flexbox
+# Atividade 02 de Flexbox
 
 ## Testando comandos de estilo:
 
